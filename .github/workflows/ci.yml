@@ -20,7 +20,7 @@ jobs:
         with:
           fetch-depth: 0 # hatch-vcs reads the version from git tags
           persist-credentials: false
-      - uses: astral-sh/setup-uv@07a047e608db84b3d8c06cd9a7c7dcc9c355c18e # v10.3.2
+      - uses: astral-sh/setup-uv@2a39bcff78b189a5800d31cfcf0205c7a3e8381e # v10.4.1
       - run: uvx ruff check .
       - run: shellcheck install.sh
       # The unit tests need only numpy and OpenCV, not the heavy ML stack.
